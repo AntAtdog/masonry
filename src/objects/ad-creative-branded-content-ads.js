@@ -23,6 +23,7 @@ export default class AdCreativeBrandedContentAds extends AbstractCrudObject {
       instagram_boost_post_access_token: 'instagram_boost_post_access_token',
       is_mca_internal: 'is_mca_internal',
       partners: 'partners',
+      promoted_page_id: 'promoted_page_id',
       ui_version: 'ui_version',
     });
   }
