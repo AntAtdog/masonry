@@ -22,6 +22,7 @@ export default class CTWAWhatsAppNumbersInfo extends AbstractCrudObject {
       formatted_whatsapp_number: 'formatted_whatsapp_number',
       is_business_number: 'is_business_number',
       page_whatsapp_number_id: 'page_whatsapp_number_id',
+      waba_id: 'waba_id',
       whatsapp_number: 'whatsapp_number',
       whatsapp_smb_device: 'whatsapp_smb_device',
     });
