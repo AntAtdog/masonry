@@ -19,6 +19,7 @@ export default class Stories extends AbstractCrudObject {
   static get Fields (): Object {
     return Object.freeze({
       creation_time: 'creation_time',
+      media_id: 'media_id',
       media_type: 'media_type',
       post_id: 'post_id',
       status: 'status',
@@ -26,4 +27,10 @@ export default class Stories extends AbstractCrudObject {
     });
   }
 
+  static get Status (): Object {
+    return Object.freeze({
+      archived: 'ARCHIVED',
+      published: 'PUBLISHED',
+    });
+  }
 }
