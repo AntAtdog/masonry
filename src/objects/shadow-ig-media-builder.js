@@ -18,6 +18,7 @@ import {AbstractCrudObject} from './../abstract-crud-object';
 export default class ShadowIGMediaBuilder extends AbstractCrudObject {
   static get Fields (): Object {
     return Object.freeze({
+      copyright_check_status: 'copyright_check_status',
       id: 'id',
       status: 'status',
       status_code: 'status_code',
