@@ -18,6 +18,7 @@ export default class CPASParentCatalogSettings extends AbstractCrudObject {
     return Object.freeze({
       attribution_windows: 'attribution_windows',
       default_currency: 'default_currency',
+      disable_use_as_parent_catalog: 'disable_use_as_parent_catalog',
       id: 'id',
     });
   }
