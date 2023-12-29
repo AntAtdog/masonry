@@ -16,6 +16,9 @@ import {AbstractCrudObject} from './../abstract-crud-object';
 export default class LeadGenQuestion extends AbstractCrudObject {
   static get Fields () {
     return Object.freeze({
+      conditional_questions_choices: 'conditional_questions_choices',
+      conditional_questions_group_id: 'conditional_questions_group_id',
+      dependent_conditional_questions: 'dependent_conditional_questions',
       key: 'key',
       label: 'label',
       options: 'options',

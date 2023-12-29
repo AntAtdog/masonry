@@ -41,7 +41,8 @@ export default class ReachEstimate extends AbstractCrudObject {
       reach: 'REACH',
       social_impressions: 'SOCIAL_IMPRESSIONS',
       video_views: 'VIDEO_VIEWS',
-      app_downloads: 'APP_DOWNLOADS'
+      app_downloads: 'APP_DOWNLOADS',
+      landing_page_views: 'LANDING_PAGE_VIEWS'
     });
   }
 }
