@@ -19,6 +19,7 @@ export default class AdCreativePlaceData extends AbstractCrudObject {
       address_string: 'address_string',
       label: 'label',
       latitude: 'latitude',
+      location_source_id: 'location_source_id',
       longitude: 'longitude',
       type: 'type'
     });
