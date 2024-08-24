@@ -32,7 +32,7 @@ let fields, params;
 fields = [
 ];
 params = {
-  'name' : 'Dynamic Value-Based lookalike',
+  'name' : 'Test Value-Based lookalike from Pixel',
   'subtype' : 'LOOKALIKE',
   'lookalike_spec' : {'origin_event_sources':[{'id':'<sourceID>'}],'type':'custom_ratio','ratio':0.01,'country':'US'},
 };
